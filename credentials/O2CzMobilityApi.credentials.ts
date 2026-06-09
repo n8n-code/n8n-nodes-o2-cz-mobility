@@ -8,7 +8,7 @@ import type {
 export class O2CzMobilityApi implements ICredentialType {
 	name = 'N8nDevO2CzMobilityApi';
 
-	displayName = 'o2-cz-mobility API';
+	displayName = 'O2 Cz Mobility API';
 
 	icon: Icon = { light: 'file:../nodes/O2CzMobility/o2-cz-mobility.png', dark: 'file:../nodes/O2CzMobility/o2-cz-mobility.dark.png' };
 
@@ -22,7 +22,7 @@ export class O2CzMobilityApi implements ICredentialType {
 			default: '',
 			required: true,
 			placeholder: 'https://api.example.com',
-			description: 'The base URL of your o2-cz-mobility API server',
+			description: 'The base URL of your O2 Cz Mobility API server',
 		},
 		{
 			displayName: 'API Key',
